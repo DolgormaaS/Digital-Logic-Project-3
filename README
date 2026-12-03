@@ -17,3 +17,17 @@ Change to *.sv types
 8. hdmi_top.xdc — Pin and timing constraints
 
 Top module: hdmi_top
+
+
+
+1. Clocking Wizard (clk_wiz_0)
+- Input: 100 MHz
+- Output: 25 MHz
+- Enable the locked output.
+2. RGB to DVI Video Encoder (rgb2dvi)
+- From the Digilent Vivado library.
+- Converts the RGB signals into HDMI-compatible TMDS signals.
+- Include its required supporting modules.
+3. hdmi_stripes_min.sv.txt
+4. XDC file
+
